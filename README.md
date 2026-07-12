@@ -1,77 +1,108 @@
-# Muhammad Saiful Islam Shaown
+<div align="center">
 
-### Computer Science Engineering Student | Full Stack Developer
+# Hi there, I'm Muhammad Saiful Islam Shaown 👋
 
-**BTech in Computer Science and Engineering**  
-National Institute of Technology Meghalaya
+### Full Stack Developer | Computer Science Engineering Student
+
+I build scalable web applications and enjoy solving problems with clean, efficient code.
+Currently pursuing my B.Tech in Computer Science and Engineering at **National Institute of Technology Meghalaya**.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)](#)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](#)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@example.com)
+
+</div>
 
 ---
 
-## Technical Skills
+## 🚀 About Me
 
-### Programming Languages
+- 🎓 B.Tech in Computer Science and Engineering, NIT Meghalaya
+- 💻 Full stack developer with hands-on experience across the MERN-adjacent stack (React, Node.js, Express, SQL/NoSQL databases)
+- 📊 Comfortable working with data using Python (NumPy, Pandas)
+- 🌱 Continuously learning new tools, frameworks, and best practices in software engineering
+- 💬 Ask me about React, Node.js, REST APIs, or database design
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages**
+
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-### Web Development
+**Frontend**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+
+**Backend**
+
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 
-### Database Management
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Database Management](https://img.shields.io/badge/Database_Management-336791?style=for-the-badge&logo=database&logoColor=white)
+**Databases**
 
-### Data Science & Analytics
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+
+**Data & Tools**
+
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
-## GitHub Statistics
+## 📌 Featured Projects
+
+> Replace these with your best 2–4 projects — recruiters look here first.
+
+### [Project Name](https://github.com/shaown/project-repo)
+Brief one-line description of what the project does and the problem it solves.
+`React` `Node.js` `Express` `MongoDB`
+
+### [Project Name](https://github.com/shaown/project-repo)
+Brief one-line description of what the project does and the problem it solves.
+`Java` `MySQL`
+
+### [Project Name](https://github.com/shaown/project-repo)
+Brief one-line description of what the project does and the problem it solves.
+`Python` `Pandas` `NumPy`
+
+---
+
+## 📈 GitHub Stats
 
 <div align="center">
-  
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shaown&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shaown&layout=compact&theme=radical)
+
+<img height="165em" src="https://github-readme-stats.vercel.app/api?username=shaown&show_icons=true&theme=radical&hide_border=true&count_private=true" />
+<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shaown&layout=compact&theme=radical&hide_border=true" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=shaown&theme=radical&hide_border=true" />
 
 </div>
 
 ---
 
-## Professional Overview
+## 📫 Let's Connect
 
-As a dedicated Computer Science Engineering student at NIT Meghalaya, I specialize in full stack web development with comprehensive expertise in both front-end and back-end technologies. My technical proficiency spans multiple programming paradigms and development frameworks.
+I'm open to internships, full-time roles, and collaboration on interesting projects.
 
-I have substantial experience in building robust web applications using modern technologies including Laravel PHP framework, Node.js with Express.js, and comprehensive database management systems. My database expertise includes designing, implementing, and optimizing MySQL databases for scalable applications.
-
-My programming foundation includes strong competencies in C, C++, and Java, complemented by data analysis skills using Python libraries such as NumPy and Pandas. This diverse technical background enables me to approach problem-solving from multiple perspectives and deliver efficient, maintainable solutions.
-
----
-
-## Technical Competencies
-
-- **Full Stack Development**: End-to-end web application development using modern frameworks and technologies
-- **Backend Development**: RESTful API development, server-side logic, and database integration
-- **Frontend Development**: Responsive web design and interactive user interfaces
-- **Database Design & Management**: Schema design, query optimization, and data integrity
-- **Software Engineering**: Object-oriented programming, algorithms, and data structures
-
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](#)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@example.com)
+[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](#)
 
 <div align="center">
 
-### Continuous Learning and Professional Growth
-
-*Building innovative solutions through code and technology*
+*Thanks for stopping by — feel free to explore my repositories!*
 
 </div>
-
----
-
-*This README updates dynamically with my latest projects and contributions*
