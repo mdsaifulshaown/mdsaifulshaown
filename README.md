@@ -13,17 +13,16 @@ A results-driven Computer Science Engineering student at NIT Meghalaya with a de
 
 ---
 
-## 📚 Education
+## Education
 
 | Degree | Institution | Duration | Status |
 |--------|-------------|----------|--------|
-| **B.Tech in Computer Science & Engineering** | National Institute of Technology Meghalaya | 2022 – 2026 (Expected) | Pursuing |
-| **Higher Secondary Certificate (Science)** | [Your College/School Name] | 2020 – 2022 | Completed |
-| **Secondary School Certificate** | [Your School Name] | 2010 – 2020 | Completed |
+| **B.Tech in Computer Science & Engineering** | National Institute of Technology Meghalaya | 2024 – 2028 (Expected) | Pursuing |
+| **Higher Secondary Certificate (Science)** | Govt. Science College, Dhaka | 2019 – 2021 | Completed |
 
 ---
 
-## 💻 Technical Arsenal
+## Technical Arsenal
 
 ### Programming Languages & Paradigms
 Proficient in multiple languages with a strong grasp of object-oriented, procedural, and event-driven programming.
@@ -77,7 +76,7 @@ Version control, containerization, and collaborative workflows.
 
 ---
 
-## 🔨 Featured Projects
+## Featured Projects
 
 ### Project Alpha: E-Commerce Platform
 A full-stack e-commerce web application with user authentication, product catalog, cart management, and order processing.  
@@ -108,7 +107,7 @@ A collaborative task manager with live updates, kanban boards, and team chat.
 
 ---
 
-## 🚀 Professional Competencies
+## Professional Competencies
 
 - **Full Stack Development** – Complete product lifecycle from requirement analysis to deployment and monitoring.
 - **Backend Architecture** – Designing secure REST/GraphQL APIs, authentication (OAuth/JWT), rate limiting, and logging.
@@ -119,7 +118,7 @@ A collaborative task manager with live updates, kanban boards, and team chat.
 
 ---
 
-## 📈 GitHub Activity & Metrics
+## GitHub Activity & Metrics
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=shaown&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats" width="49%" />
@@ -140,7 +139,7 @@ A collaborative task manager with live updates, kanban boards, and team chat.
 
 ---
 
-## 📫 Contact & Networking
+## Contact & Networking
 
 I am actively seeking challenging internship and full-time opportunities where I can contribute to impactful projects, collaborate with experienced engineers, and continue growing as a developer. Reach out for potential collaborations, technical discussions, or just to connect.
 
@@ -153,7 +152,7 @@ I am actively seeking challenging internship and full-time opportunities where I
 
 ---
 
-## 🔄 Current Focus
+## Current Focus
 
 - Deepening expertise in **System Design** and **Cloud Architecture (AWS, GCP)**.
 - Exploring **Next.js** and **TypeScript** for full-stack type safety and server-side rendering.
