@@ -7,23 +7,22 @@
 
 ---
 
-## 🧾 Profile
+## Profile
 
 A results-driven Computer Science Engineering student at NIT Meghalaya with a deep-rooted passion for building scalable, efficient, and maintainable software systems. Specializing in full stack web development, I bring hands-on experience across the entire application stack — from crafting pixel-perfect responsive interfaces to architecting high-performance backends and managing complex data stores. I thrive at the intersection of theory and practice, applying core computer science principles (algorithms, data structures, OOP, DBMS) to solve real-world engineering problems. Committed to continuous learning, I actively contribute to projects that demand clean architecture, robust error handling, and elegant user experiences.
 
 ---
 
-## 📚 Education
+## Education
 
 | Degree | Institution | Duration | Status |
 |--------|-------------|----------|--------|
-| **B.Tech in Computer Science & Engineering** | National Institute of Technology Meghalaya | 2022 – 2026 (Expected) | Pursuing |
-| **Higher Secondary Certificate (Science)** | [Your College/School Name] | 2020 – 2022 | Completed |
-| **Secondary School Certificate** | [Your School Name] | 2010 – 2020 | Completed |
+| **B.Tech in Computer Science & Engineering** | National Institute of Technology Meghalaya, India | 2022 – 2026 (Expected) | Pursuing |
+| **Higher Secondary Certificate (Science)** | Govt. Science College, Dhaka, Bangladesh | 2020 – 2022 | Completed |
 
 ---
 
-## 💻 Technical Arsenal
+## Technical Arsenal
 
 ### Programming Languages & Paradigms
 Proficient in multiple languages with a strong grasp of object-oriented, procedural, and event-driven programming.
@@ -40,10 +39,7 @@ Building intuitive, accessible, and performance-optimized user interfaces.
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
-### Backend & API Development
 Designing RESTful services, middleware, and scalable server-side logic.
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
@@ -77,29 +73,27 @@ Version control, containerization, and collaborative workflows.
 
 ---
 
-## 🔨 Featured Projects
+## Featured Projects
 
 ### NITMedi – Digital Medical Center Management for NIT Meghalaya
 A comprehensive software system that digitizes all patient consultations for students, faculty, and staff at the NIT Meghalaya Medical Center.  
-**Stack:** React, Node.js, Express.js, MongoDB, JWT Authentication  
+**Stack:** HTML5, CSS3, PHP, MySQL
 **Highlights:**
-- Architected role-based dashboards for doctors, patients (students/staff), and administrators.
-- Engineered a secure, searchable electronic health record (EHR) system with complete consultation history, prescriptions, and follow-up reminders.
-- Designed RESTful APIs that serve 15+ endpoints, handling over 200 daily consultation logs.
-- Implemented real-time appointment scheduling and queue management to minimize wait times at the center.
+- Architected role-based dashboards for doctors, patients (students/staff) and administrators.
+- Engineered a secure, searchable electronic health record (EHR) system with complete consultation history, prescriptions.
 
 ### Gen-Table Admin – Automated Routine & Timetable Generator
 An intelligent administration panel that automatically generates conflict-free class routines for all departments and semesters at NIT Meghalaya.  
-**Stack:** Python (Flask), React, MySQL, Genetic Algorithm / Constraint Satisfaction Solver  
+**Stack:** TypeScript, React, Node.js, Express.js, PostgreSQL, Backtracking Algorithm
 **Highlights:**
 - Built a heuristic scheduling engine capable of generating semester-wise timetables for 10+ departments and 500+ courses while respecting faculty availability, room capacity, and lab constraints.
 - Reduced manual timetable creation time from weeks to under 2 minutes.
 - Provided an admin dashboard with drag-and-drop adjustments and real-time conflict detection.
-- Exported final routines in PDF/Excel formats for distribution to faculty and students.
+- Exported final routines in PDF formats for distribution to faculty and students.
 
 ### Hostel Management System for NIT Meghalaya
 A full-stack web application managing hostel allocations, room transfers, maintenance requests, and visitor logs across all campus hostels.  
-**Stack:** React, Node.js, Express.js, PostgreSQL, Material UI  
+**Stack:** React, Node.js, Express.js, PostgreSQL, Prisma, Material UI  
 **Highlights:**
 - Developed a centralized platform for the Chief Warden office to allocate rooms based on merit, year, and special requirements.
 - Automated waiting list and swap request handling with transparent status tracking.
@@ -108,7 +102,7 @@ A full-stack web application managing hostel allocations, room transfers, mainte
 
 ### Smart Attendance System – Mobile-Integrated Solution
 A cross-platform mobile attendance application paired with a web dashboard, enabling QR/Bluetooth-based attendance marking for NIT Meghalaya students and faculty.  
-**Stack:** React Native, Node.js, Express.js, MongoDB, Firebase Cloud Messaging  
+**Stack:** React Native, Node.js, Express.js, PostgreSQL Firebase 
 **Highlights:**
 - Designed a mobile app allowing faculty to generate dynamic session QR codes, and students to mark attendance instantly within campus premises.
 - Implemented geofencing and timestamp validation to prevent proxy attendance.
@@ -128,7 +122,7 @@ An ongoing project that automates the search for foreign universities by filteri
 
 ---
 
-## 🚀 Professional Competencies
+## Professional Competencies
 
 - **Full Stack Development** – Complete product lifecycle from requirement analysis to deployment and monitoring.
 - **Backend Architecture** – Designing secure RESTful APIs, authentication (OAuth/JWT), rate limiting, and logging.
@@ -139,7 +133,7 @@ An ongoing project that automates the search for foreign universities by filteri
 
 ---
 
-## 📈 GitHub Activity & Metrics
+## GitHub Activity & Metrics
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=shaown&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats" width="49%" />
@@ -160,7 +154,7 @@ An ongoing project that automates the search for foreign universities by filteri
 
 ---
 
-## 📫 Contact & Networking
+## Contact & Networking
 
 I am actively seeking challenging internship and full-time opportunities where I can contribute to impactful projects, collaborate with experienced engineers, and continue growing as a developer. Reach out for potential collaborations, technical discussions, or just to connect.
 
@@ -173,7 +167,7 @@ I am actively seeking challenging internship and full-time opportunities where I
 
 ---
 
-## 🔄 Current Focus
+## Current Focus
 
 - Deepening expertise in **System Design** and **Cloud Architecture (AWS, GCP)**.
 - Exploring **Next.js** and **TypeScript** for full-stack type safety and server-side rendering.
