@@ -13,16 +13,17 @@ A results-driven Computer Science Engineering student at NIT Meghalaya with a de
 
 ---
 
-## Education
+## 📚 Education
 
 | Degree | Institution | Duration | Status |
 |--------|-------------|----------|--------|
-| **B.Tech in Computer Science & Engineering** | National Institute of Technology Meghalaya | 2024 – 2028 (Expected) | Pursuing |
-| **Higher Secondary Certificate (Science)** | Govt. Science College, Dhaka | 2019 – 2021 | Completed |
+| **B.Tech in Computer Science & Engineering** | National Institute of Technology Meghalaya | 2022 – 2026 (Expected) | Pursuing |
+| **Higher Secondary Certificate (Science)** | [Your College/School Name] | 2020 – 2022 | Completed |
+| **Secondary School Certificate** | [Your School Name] | 2010 – 2020 | Completed |
 
 ---
 
-## Technical Arsenal
+## 💻 Technical Arsenal
 
 ### Programming Languages & Paradigms
 Proficient in multiple languages with a strong grasp of object-oriented, procedural, and event-driven programming.
@@ -76,41 +77,61 @@ Version control, containerization, and collaborative workflows.
 
 ---
 
-## Featured Projects
+## 🔨 Featured Projects
 
-### Project Alpha: E-Commerce Platform
-A full-stack e-commerce web application with user authentication, product catalog, cart management, and order processing.  
-**Stack:** React, Node.js, Express, MongoDB, JWT, Stripe API  
+### NITMedi – Digital Medical Center Management for NIT Meghalaya
+A comprehensive software system that digitizes all patient consultations for students, faculty, and staff at the NIT Meghalaya Medical Center.  
+**Stack:** React, Node.js, Express.js, MongoDB, JWT Authentication  
 **Highlights:**
-- Implemented role-based access control (admin, customer) with secure session handling.
-- Designed RESTful APIs following MVC architecture, serving 20+ endpoints.
-- Optimized MongoDB queries with appropriate indexing, reducing average response time by 40%.
-- Integrated Stripe payment gateway with webhook handling for real-time transaction updates.
+- Architected role-based dashboards for doctors, patients (students/staff), and administrators.
+- Engineered a secure, searchable electronic health record (EHR) system with complete consultation history, prescriptions, and follow-up reminders.
+- Designed RESTful APIs that serve 15+ endpoints, handling over 200 daily consultation logs.
+- Implemented real-time appointment scheduling and queue management to minimize wait times at the center.
 
-### Project Beta: Student Performance Analytics Dashboard
-A data-driven dashboard analyzing student academic performance using machine learning and interactive visualizations.  
-**Stack:** Python, Pandas, NumPy, Flask, React, Chart.js  
+### Gen-Table Admin – Automated Routine & Timetable Generator
+An intelligent administration panel that automatically generates conflict-free class routines for all departments and semesters at NIT Meghalaya.  
+**Stack:** Python (Flask), React, MySQL, Genetic Algorithm / Constraint Satisfaction Solver  
 **Highlights:**
-- Cleaned and transformed raw institutional data for 500+ students.
-- Built predictive models (linear regression) to identify at-risk students with 85% accuracy.
-- Created dynamic visualizations that allowed faculty to filter and drill down by department, course, and semester.
+- Built a heuristic scheduling engine capable of generating semester-wise timetables for 10+ departments and 500+ courses while respecting faculty availability, room capacity, and lab constraints.
+- Reduced manual timetable creation time from weeks to under 2 minutes.
+- Provided an admin dashboard with drag-and-drop adjustments and real-time conflict detection.
+- Exported final routines in PDF/Excel formats for distribution to faculty and students.
 
-### Project Gamma: Real-Time Task Management System
-A collaborative task manager with live updates, kanban boards, and team chat.  
-**Stack:** React, Node.js, Socket.io, PostgreSQL, Sequelize ORM  
+### Hostel Management System for NIT Meghalaya
+A full-stack web application managing hostel allocations, room transfers, maintenance requests, and visitor logs across all campus hostels.  
+**Stack:** React, Node.js, Express.js, PostgreSQL, Material UI  
 **Highlights:**
-- Achieved real-time synchronization using WebSockets for instantaneous UI updates across users.
-- Engineered a relational schema to handle complex dependencies between tasks, projects, and users.
-- Containerized the entire application using Docker for consistent development and deployment.
+- Developed a centralized platform for the Chief Warden office to allocate rooms based on merit, year, and special requirements.
+- Automated waiting list and swap request handling with transparent status tracking.
+- Integrated a maintenance module where students can raise tickets, and hostel staff can update repair status in real time.
+- Enforced data integrity with relational constraints and role-based access (student, warden, caretaker, admin).
+
+### Smart Attendance System – Mobile-Integrated Solution
+A cross-platform mobile attendance application paired with a web dashboard, enabling QR/Bluetooth-based attendance marking for NIT Meghalaya students and faculty.  
+**Stack:** React Native, Node.js, Express.js, MongoDB, Firebase Cloud Messaging  
+**Highlights:**
+- Designed a mobile app allowing faculty to generate dynamic session QR codes, and students to mark attendance instantly within campus premises.
+- Implemented geofencing and timestamp validation to prevent proxy attendance.
+- Synced attendance data in real time with a web dashboard for live reports, percentage tracking, and defaulter alerts.
+- Deployed push notifications to remind students of low attendance thresholds.
+
+### MoveAbro – Intelligent University Filtering Platform (Ongoing)
+An ongoing project that automates the search for foreign universities by filtering institutions based on a student’s academic profile, budget, test scores, and personal preferences.  
+**Stack:** Next.js, TypeScript, Node.js, MongoDB, REST APIs (university data aggregation)  
+**Highlights:**
+- Aggregates and cleanses admission data from 1000+ universities worldwide.
+- Applies a configurable scoring algorithm that matches student profiles (CGPA, GRE/TOEFL, work experience) with program requirements.
+- Presents a ranked, filterable list of suitable universities with scholarship and cost-of-living estimates.
+- Planned to incorporate real-time data updates and an interactive “chances of admission” calculator.
 
 *(See pinned repositories below for code, live demos, and detailed documentation.)*
 
 ---
 
-## Professional Competencies
+## 🚀 Professional Competencies
 
 - **Full Stack Development** – Complete product lifecycle from requirement analysis to deployment and monitoring.
-- **Backend Architecture** – Designing secure REST/GraphQL APIs, authentication (OAuth/JWT), rate limiting, and logging.
+- **Backend Architecture** – Designing secure RESTful APIs, authentication (OAuth/JWT), rate limiting, and logging.
 - **Frontend Excellence** – State management (Redux/Context API), responsive design, performance optimization (lazy loading, code splitting).
 - **Database Engineering** – Schema normalization/denormalization, complex SQL queries, aggregation pipelines, migration strategies.
 - **Software Engineering Foundations** – OOP, SOLID principles, design patterns, unit/integration testing (Jest, Mocha).
@@ -118,7 +139,7 @@ A collaborative task manager with live updates, kanban boards, and team chat.
 
 ---
 
-## GitHub Activity & Metrics
+## 📈 GitHub Activity & Metrics
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=shaown&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats" width="49%" />
@@ -139,7 +160,7 @@ A collaborative task manager with live updates, kanban boards, and team chat.
 
 ---
 
-## Contact & Networking
+## 📫 Contact & Networking
 
 I am actively seeking challenging internship and full-time opportunities where I can contribute to impactful projects, collaborate with experienced engineers, and continue growing as a developer. Reach out for potential collaborations, technical discussions, or just to connect.
 
@@ -152,7 +173,7 @@ I am actively seeking challenging internship and full-time opportunities where I
 
 ---
 
-## Current Focus
+## 🔄 Current Focus
 
 - Deepening expertise in **System Design** and **Cloud Architecture (AWS, GCP)**.
 - Exploring **Next.js** and **TypeScript** for full-stack type safety and server-side rendering.
