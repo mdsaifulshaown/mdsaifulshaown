@@ -136,20 +136,7 @@ An ongoing project that automates the search for foreign universities by filteri
 ## GitHub Activity & Metrics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mdsaifulshaown&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true&cache_seconds=1800&v=2" alt="GitHub Stats" width="49%" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=mdsaifulshaown&theme=radical&hide_border=true&v=2" alt="GitHub Streak" width="49%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mdsaifulshaown&layout=compact&theme=radical&hide_border=true&langs_count=10&cache_seconds=1800&v=2" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=mdsaifulshaown&theme=radical&no-frame=true&row=1&column=7&v=2" alt="GitHub Trophies" />
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mdsaifulshaown&style=flat-square&color=blue&v=2" alt="Profile Views" />
 </p>
 
 ---
