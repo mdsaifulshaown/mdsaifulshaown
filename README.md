@@ -1,8 +1,12 @@
 <h1 align="center">Muhammad Saiful Islam Shaown</h1>
-<h3 align="center">Computer Science & Engineering Undergraduate | Full Stack Developer</h3>
+
+<h3 align="center">
+Computer Science & Engineering Undergraduate | Full Stack Developer
+</h3>
+
 <p align="center">
-  <img src="https://img.shields.io/badge/National_Institute_of_Technology-Meghalaya-003366?style=for-the-badge&logo=google-scholar&logoColor=white">
-  <img src="https://img.shields.io/badge/B.Tech-Computer_Science_&_Engineering-1f425f?style=for-the-badge">
+  <img src="https://img.shields.io/badge/National_Institute_of_Technology-Meghalaya-003366?style=for-the-badge&logo=google-scholar&logoColor=white" />
+  <img src="https://img.shields.io/badge/B.Tech-Computer_Science_%26_Engineering-1F425F?style=for-the-badge" />
 </p>
 
 ---
